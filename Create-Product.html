@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxhzzuUl6Qwzkv7ETCtD7UJIF240jS1iEeMQ&s" type="image/x-icon">
+</head>
+<body>
+    <h1>Create Product</h1>
+    <h2>Detail Product</h2>
+    <form action="">
+        <p><label for="Product">Product name :</label></p>
+        <input type="text" name="Product" id="Product" value="">
+        <p><label for="product">Product category :</label></p>
+        <select name="product" id="product">
+            <option value="toys">Toys</option>
+            <option value="sport-exercise">Sport & Exercise</option>
+            <option value="furniture">Furniture</option>
+            <option value="tech">Technology</option>
+        </select>
+        <p><label for="freshness">Product Freshness :</label></p>
+        <input type="radio" name="freshness" id="brand-new" value="brand-new">
+        <label for="brand-new">Brand New</label>
+        <br>
+        <input type="radio" name="freshness" id="second" value="second">
+        <label for="second">Second Hand</label>
+        <br>
+        <input type="radio" name="freshness" id="refurbished" value="refurbished">
+        <label for="refurbished">Refurbished</label>
+        <br>
+        <label for="file">Image of Product  </label>
+        <input type="file">
+        <p><label for="description">Additional Description</label></p>
+        <textarea name="Additional" id="description" rows="7" cols="50"></textarea>
+        <p><label for="price">Product price :</label></p>
+        <input type="number" name="price" id="price">
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
